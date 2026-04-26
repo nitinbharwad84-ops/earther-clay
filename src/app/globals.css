@@ -2,26 +2,36 @@
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
-body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
-}
-
 @layer utilities {
   .text-balance {
     text-wrap: balance;
+  }
+}
+
+@layer base {
+  :root {
+    --background: 44 43% 97%; /* #FAF7F2 */
+    --foreground: 138 11% 26%; /* #3B4A3F */
+    --card: 44 43% 97%;
+    --card-foreground: 138 11% 26%;
+    --popover: 44 43% 97%;
+    --popover-foreground: 138 11% 26%;
+    --primary: 18 52% 54%; /* #C2714F Terracotta */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 37 54% 81%; /* #E8D5B7 Sand */
+    --secondary-foreground: 138 11% 26%;
+    --muted: 37 54% 81%;
+    --muted-foreground: 138 11% 40%;
+    --accent: 37 54% 81%;
+    --accent-foreground: 138 11% 26%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 37 54% 81%;
+    --input: 37 54% 81%;
+    --ring: 18 52% 54%;
+    --radius: 0.5rem;
+  }
+  body {
+    @apply bg-background text-on-background;
   }
 }
